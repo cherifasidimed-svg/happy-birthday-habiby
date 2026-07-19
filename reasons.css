@@ -1,0 +1,64 @@
+body{
+    margin:0;
+    background:#050505;
+    color:white;
+    font-family:'Playfair Display',serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    text-align:center;
+}
+
+.reasonsTitle{
+    font-size:42px;
+    margin-bottom:10px;
+    color:#f7f2eb;
+}
+
+.reasonCounter{
+    font-size:14px;
+    letter-spacing:4px;
+    color:#9f9f9f;
+    margin-bottom:25px;
+    text-transform:uppercase;
+}
+
+#reasonText{
+    font-size:30px;
+    line-height:1.6;
+    font-weight:500;
+    max-width:650px;
+    margin:25px auto 50px;
+    color:#fff;
+}
+
+button{
+    padding:18px 40px;
+    border-radius:50px;
+    border:1px solid rgba(255,255,255,.3);
+    background:rgba(255,255,255,.08);
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:white;
+    color:black;
+}
+
+.reasonSection{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
